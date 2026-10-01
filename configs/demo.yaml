@@ -1,0 +1,9 @@
+# The synthetic eval corpus's config (evals/fixtures/demo_*.json). Every
+# company in it is fictional: `signalbrief run` against this config searches
+# the live web and will find nothing useful. Use it with `signalbrief eval`.
+name: demo
+watchlist: [Quillmoor Robotics, Veltrane Analytics]
+lens: "funding, acquisitions, and leadership changes"
+window: week
+max_results_per_query: 10
+extract_top_k: 6

@@ -1,0 +1,173 @@
+{
+  "planned_queries": [
+    "Quillmoor Robotics funding",
+    "Quillmoor Robotics leadership",
+    "Veltrane Analytics acquisition",
+    "Veltrane Analytics news"
+  ],
+  "search_responses": {
+    "Quillmoor Robotics funding": {
+      "query": "Quillmoor Robotics funding",
+      "follow_up_questions": null,
+      "answer": null,
+      "images": [],
+      "results": [
+        {
+          "url": "https://roboticsbeat.example/2026/07/23/quillmoor-robotics-raises-40m-series-b",
+          "title": "Quillmoor Robotics raises $40 million Series B to scale warehouse picking arms",
+          "content": "Quillmoor Robotics, a Pittsburgh startup that builds robotic arms for picking individual items in warehouses, has raised $40 million in a Series B round led by Ferngate Ventures.",
+          "score": 0.94,
+          "published_date": "Thu, 23 Jul 2026 14:05:00 GMT",
+          "raw_content": null
+        },
+        {
+          "url": "https://thefundingwire.example/deals/2026/07/24/ferngate-leads-40m-round-in-quillmoor",
+          "title": "Ferngate leads $40M round in warehouse-robot maker Quillmoor",
+          "content": "Ferngate Ventures has led a $40 million Series B investment in Quillmoor Robotics, the warehouse automation company announced on July 23, 2026.",
+          "score": 0.88,
+          "published_date": "Fri, 24 Jul 2026 09:30:00 GMT",
+          "raw_content": null
+        },
+        {
+          "url": "https://supplychaindigest.example/features/what-picking-robots-still-cant-do",
+          "title": "What warehouse picking robots still can't do",
+          "content": "Robotic picking has improved quickly, but most warehouses still pick the majority of items by hand.",
+          "score": 0.42,
+          "published_date": "Sun, 26 Jul 2026 11:00:00 GMT",
+          "raw_content": null
+        }
+      ],
+      "response_time": 0.0,
+      "request_id": "synthetic-1"
+    },
+    "Quillmoor Robotics leadership": {
+      "query": "Quillmoor Robotics leadership",
+      "follow_up_questions": null,
+      "answer": null,
+      "images": [],
+      "results": [
+        {
+          "url": "https://roboticsbeat.example/2026/07/27/quillmoor-robotics-hires-cfo",
+          "title": "Quillmoor Robotics hires Grainline Logistics finance chief as CFO",
+          "content": "Quillmoor Robotics has appointed Daniel Reyes, previously CFO of Grainline Logistics, as chief financial officer.",
+          "score": 0.91,
+          "published_date": "Mon, 27 Jul 2026 13:40:00 GMT",
+          "raw_content": null
+        },
+        {
+          "url": "https://roboticsbeat.example/2026/07/23/quillmoor-robotics-raises-40m-series-b",
+          "title": "Quillmoor Robotics raises $40 million Series B to scale warehouse picking arms",
+          "content": "Quillmoor Robotics, a Pittsburgh startup that builds robotic arms for picking individual items in warehouses, has raised $40 million in a Series B round led by Ferngate Ventures.",
+          "score": 0.39,
+          "published_date": "Thu, 23 Jul 2026 14:05:00 GMT",
+          "raw_content": null
+        }
+      ],
+      "response_time": 0.0,
+      "request_id": "synthetic-2"
+    },
+    "Veltrane Analytics acquisition": {
+      "query": "Veltrane Analytics acquisition",
+      "follow_up_questions": null,
+      "answer": null,
+      "images": [],
+      "results": [
+        {
+          "url": "https://enterprisedata.example/news/2026/07/26/veltrane-analytics-to-acquire-cobaltine-data",
+          "title": "Veltrane Analytics agrees to acquire Cobaltine Data for $220 million",
+          "content": "Veltrane Analytics has agreed to acquire Cobaltine Data, a startup that runs managed data pipelines for mid-sized retailers, for $220 million in cash and stock.",
+          "score": 0.95,
+          "published_date": "Sun, 26 Jul 2026 16:00:00 GMT",
+          "raw_content": null
+        },
+        {
+          "url": "https://marketdesk.example/2026/07/27/veltrane-cobaltine-deal-owning-the-pipeline",
+          "title": "Veltrane's $220M Cobaltine deal is a bet on owning the data pipeline",
+          "content": "Veltrane Analytics' agreement to buy Cobaltine Data for $220 million gives the retail-forecasting company control of the pipelines that feed its models, analysts said.",
+          "score": 0.87,
+          "published_date": "Mon, 27 Jul 2026 08:15:00 GMT",
+          "raw_content": null
+        }
+      ],
+      "response_time": 0.0,
+      "request_id": "synthetic-3"
+    },
+    "Veltrane Analytics news": {
+      "query": "Veltrane Analytics news",
+      "follow_up_questions": null,
+      "answer": null,
+      "images": [],
+      "results": [
+        {
+          "url": "https://marketdesk.example/2026/07/27/veltrane-cobaltine-deal-owning-the-pipeline",
+          "title": "Veltrane's $220M Cobaltine deal is a bet on owning the data pipeline",
+          "content": "Veltrane Analytics' agreement to buy Cobaltine Data for $220 million gives the retail-forecasting company control of the pipelines that feed its models, analysts said.",
+          "score": 0.81,
+          "published_date": "Mon, 27 Jul 2026 08:15:00 GMT",
+          "raw_content": null
+        },
+        {
+          "url": "https://enterprisedata.example/news/2026/07/26/veltrane-analytics-to-acquire-cobaltine-data",
+          "title": "Veltrane Analytics agrees to acquire Cobaltine Data for $220 million",
+          "content": "Veltrane Analytics has agreed to acquire Cobaltine Data, a startup that runs managed data pipelines for mid-sized retailers, for $220 million in cash and stock.",
+          "score": 0.79,
+          "published_date": "Sun, 26 Jul 2026 16:00:00 GMT",
+          "raw_content": null
+        }
+      ],
+      "response_time": 0.0,
+      "request_id": "synthetic-4"
+    }
+  },
+  "extract_responses": {
+    "https://roboticsbeat.example/2026/07/23/quillmoor-robotics-raises-40m-series-b": {
+      "url": "https://roboticsbeat.example/2026/07/23/quillmoor-robotics-raises-40m-series-b",
+      "title": "Quillmoor Robotics raises $40 million Series B to scale warehouse picking arms",
+      "raw_content": "Quillmoor Robotics, a Pittsburgh startup that builds robotic arms for picking individual items in warehouses, said on Thursday, July 23, 2026, that it has raised $40 million in a Series B round led by Ferngate Ventures. Existing investors Old Mill Capital and Harrow Street Partners also took part.\n\nThe company plans to use the money to double its manufacturing capacity and grow its field-service team ahead of deployments with two regional grocery chains scheduled for early 2027.\n\n\"Picking is still the most labour-intensive job in a modern warehouse,\" chief executive Mara Ilves said. \"This round lets us build arms as fast as customers are asking for them.\"\n\nQuillmoor has raised $58 million to date. It did not disclose its valuation.\n\nThe Series B follows a pilot at a distribution centre in Ohio, where the company says its arms handled more than 1,200 picks per hour across a catalogue of about 30,000 products.",
+      "images": []
+    },
+    "https://thefundingwire.example/deals/2026/07/24/ferngate-leads-40m-round-in-quillmoor": {
+      "url": "https://thefundingwire.example/deals/2026/07/24/ferngate-leads-40m-round-in-quillmoor",
+      "title": "Ferngate leads $40M round in warehouse-robot maker Quillmoor",
+      "raw_content": "Ferngate Ventures has led a $40 million Series B investment in Quillmoor Robotics, the warehouse automation company announced on July 23, 2026.\n\nQuillmoor's arms combine a suction gripper with a vision model trained on retail packaging to pick single items from mixed bins, a task most warehouses still staff by hand. The company says two regional grocery chains are preparing larger rollouts next year.\n\nFerngate partner Tomas Brandt will join Quillmoor's board. \"Every operator we spoke to has the same bottleneck,\" Brandt said.\n\nExisting investors Old Mill Capital and Harrow Street Partners also invested. The round brings Quillmoor's total funding to $58 million.",
+      "images": []
+    },
+    "https://enterprisedata.example/news/2026/07/26/veltrane-analytics-to-acquire-cobaltine-data": {
+      "url": "https://enterprisedata.example/news/2026/07/26/veltrane-analytics-to-acquire-cobaltine-data",
+      "title": "Veltrane Analytics agrees to acquire Cobaltine Data for $220 million",
+      "raw_content": "Veltrane Analytics said on Sunday, July 26, 2026, that it has agreed to acquire Cobaltine Data, a startup that runs managed data pipelines for mid-sized retailers, for $220 million in cash and stock.\n\nThe deal is expected to close in the fourth quarter of 2026, subject to regulatory approval. Cobaltine's 85 employees will join Veltrane's platform group, and its co-founder and chief executive, Priya Castellan, will report to Veltrane chief technology officer Owen Marsh.\n\nVeltrane sells demand-forecasting software to retailers and has been building its own ingestion tooling. \"Our customers spend more time moving data than using it,\" Marsh said. \"Cobaltine fixes the moving part.\"\n\nCobaltine was founded in 2021. Veltrane said the purchase would not change its full-year guidance.",
+      "images": []
+    },
+    "https://marketdesk.example/2026/07/27/veltrane-cobaltine-deal-owning-the-pipeline": {
+      "url": "https://marketdesk.example/2026/07/27/veltrane-cobaltine-deal-owning-the-pipeline",
+      "title": "Veltrane's $220M Cobaltine deal is a bet on owning the data pipeline",
+      "raw_content": "Veltrane Analytics' agreement to buy Cobaltine Data for $220 million, announced on Sunday, July 26, 2026, gives the retail-forecasting company control of the pipelines that feed its models, analysts said on Monday.\n\n\"Forecasting vendors have been competing on model accuracy while their customers struggle to get clean data in,\" said Lena Hoffmann, an analyst at Meridian Research. \"Buying Cobaltine moves Veltrane down the stack.\"\n\nThe price, paid in a mix of cash and stock, values Cobaltine at roughly nine times its annual recurring revenue, according to two people familiar with the terms. Veltrane expects the deal to close in the fourth quarter.",
+      "images": []
+    },
+    "https://roboticsbeat.example/2026/07/27/quillmoor-robotics-hires-cfo": {
+      "url": "https://roboticsbeat.example/2026/07/27/quillmoor-robotics-hires-cfo",
+      "title": "Quillmoor Robotics hires Grainline Logistics finance chief as CFO",
+      "raw_content": "Quillmoor Robotics has appointed Daniel Reyes as chief financial officer, the warehouse-robotics company said on Monday, July 27, 2026. Reyes, previously CFO of the freight company Grainline Logistics, starts on August 10, 2026.\n\nHe replaces co-founder Ana Petrakis, who had been acting as interim finance chief and will return to running operations full time.\n\nChief executive Mara Ilves said Reyes would lead the company's preparation for larger customer contracts, which require audited financials and multi-year pricing.",
+      "images": []
+    },
+    "https://supplychaindigest.example/features/what-picking-robots-still-cant-do": {
+      "url": "https://supplychaindigest.example/features/what-picking-robots-still-cant-do",
+      "title": "What warehouse picking robots still can't do",
+      "raw_content": "Robotic picking has improved quickly, but most warehouses still pick the majority of items by hand. Operators and vendors who spoke to us pointed to the same three gaps.\n\nThe first is packaging. Shrink-wrapped multipacks, soft bags and reflective foil still defeat many vision systems, and suction grippers struggle with anything porous.\n\nThe second is exceptions. A robot that handles 95% of picks still needs a person nearby for the rest, which limits the labour saving on small sites.\n\nThe third is integration. Vendors including Quillmoor Robotics and several larger automation firms now sell software that plugs into existing warehouse management systems, but operators said deployments still take months.\n\nNone of the operators expected picking to be fully automated within five years.",
+      "images": []
+    }
+  },
+  "meta": {
+    "config_name": "demo",
+    "capture_window": "month",
+    "eval_window": "week",
+    "extract_top_k": 6,
+    "captured_at": "2026-07-28",
+    "model": "moonshotai/Kimi-K2.6",
+    "git_sha": "synthetic",
+    "synthetic": true,
+    "unextracted_dropped": 0,
+    "arm": "run2",
+    "split_date": "2026-07-24"
+  }
+}

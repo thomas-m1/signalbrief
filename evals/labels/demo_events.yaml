@@ -1,0 +1,67 @@
+# signalbrief evaluation labels -- demo
+#
+# Synthetic corpus for running the harness from a fresh clone (see
+# evals/README.md).
+# Every company, person, and outlet is fictional and every URL is on the
+# reserved .example domain. Scores on this corpus exercise the harness; they
+# are not a measurement of the pipeline.
+version: 1
+config: demo
+capture: evals/fixtures/demo_capture.json
+split_date: '2026-07-24'
+articles:
+- url_key: https://roboticsbeat.example/2026/07/23/quillmoor-robotics-raises-40m-series-b
+  url: https://roboticsbeat.example/2026/07/23/quillmoor-robotics-raises-40m-series-b
+  title: Quillmoor Robotics raises $40 million Series B to scale warehouse picking arms
+  published_date: Thu, 23 Jul 2026 14:05:00 GMT
+  events:
+  - event_id: EV1
+    entity: Quillmoor Robotics
+    event_type: funding
+    announcement_date: '2026-07-23'
+    amount: $40 million
+- url_key: https://thefundingwire.example/deals/2026/07/24/ferngate-leads-40m-round-in-quillmoor
+  url: https://thefundingwire.example/deals/2026/07/24/ferngate-leads-40m-round-in-quillmoor
+  title: Ferngate leads $40M round in warehouse-robot maker Quillmoor
+  published_date: Fri, 24 Jul 2026 09:30:00 GMT
+  events:
+  - event_id: EV1
+    entity: Quillmoor Robotics
+    event_type: funding
+    announcement_date: '2026-07-23'
+    amount: $40 million
+- url_key: https://enterprisedata.example/news/2026/07/26/veltrane-analytics-to-acquire-cobaltine-data
+  url: https://enterprisedata.example/news/2026/07/26/veltrane-analytics-to-acquire-cobaltine-data
+  title: Veltrane Analytics agrees to acquire Cobaltine Data for $220 million
+  published_date: Sun, 26 Jul 2026 16:00:00 GMT
+  events:
+  - event_id: EV2
+    entity: Veltrane Analytics
+    event_type: acquisition
+    announcement_date: '2026-07-26'
+    amount: $220 million
+- url_key: https://marketdesk.example/2026/07/27/veltrane-cobaltine-deal-owning-the-pipeline
+  url: https://marketdesk.example/2026/07/27/veltrane-cobaltine-deal-owning-the-pipeline
+  title: Veltrane's $220M Cobaltine deal is a bet on owning the data pipeline
+  published_date: Mon, 27 Jul 2026 08:15:00 GMT
+  events:
+  - event_id: EV2
+    entity: Veltrane Analytics
+    event_type: acquisition
+    announcement_date: '2026-07-26'
+    amount: $220 million
+- url_key: https://roboticsbeat.example/2026/07/27/quillmoor-robotics-hires-cfo
+  url: https://roboticsbeat.example/2026/07/27/quillmoor-robotics-hires-cfo
+  title: Quillmoor Robotics hires Grainline Logistics finance chief as CFO
+  published_date: Mon, 27 Jul 2026 13:40:00 GMT
+  events:
+  - event_id: EV3
+    entity: Quillmoor Robotics
+    event_type: leadership
+    announcement_date: '2026-07-27'
+    amount: null
+- url_key: https://supplychaindigest.example/features/what-picking-robots-still-cant-do
+  url: https://supplychaindigest.example/features/what-picking-robots-still-cant-do
+  title: What warehouse picking robots still can't do
+  published_date: Sun, 26 Jul 2026 11:00:00 GMT
+  events: []

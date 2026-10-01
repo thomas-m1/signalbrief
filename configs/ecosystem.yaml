@@ -1,0 +1,7 @@
+name: ecosystem
+watchlist: [LangChain, OpenAI, Anthropic, CrewAI, LlamaIndex, Nebius]
+lens: "funding, product launches, and leadership changes"
+window: week
+max_results_per_query: 10
+extract_top_k: 15
+exclude_domains: [instagram.com, wellfound.com]

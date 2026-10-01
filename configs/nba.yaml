@@ -1,0 +1,8 @@
+# Demonstrates that the pipeline is domain-general: same code, one config
+# swap, entirely different subject matter.
+name: nba
+watchlist: [Lakers, Celtics, Warriors]
+lens: "player injuries and roster changes"
+window: week
+max_results_per_query: 10
+extract_top_k: 15

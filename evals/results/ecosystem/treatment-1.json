@@ -1,0 +1,1235 @@
+{
+  "arm": "treatment",
+  "repeat": 1,
+  "run_ids": {
+    "run1": "6aeaa9cce721",
+    "run2": "eec3c3238428"
+  },
+  "scored_at": "2026-07-31T19:40:32.664247+00:00",
+  "metrics": {
+    "cluster_precision": 0.0,
+    "cluster_recall": 0.0,
+    "cluster_f1": 0.0,
+    "detection_precision": 0.7142857142857143,
+    "detection_recall": 0.5,
+    "mean_jaccard": 0.8666666666666666,
+    "fragmentation": 4,
+    "conflation": 3,
+    "mention_coverage": 0.2777777777777778,
+    "spurious_events": 2,
+    "spurious_from_zero_event_articles": 0,
+    "novelty_false_positive_rate": 0.0,
+    "novelty_recall": 1.0,
+    "date_exact": 0.8,
+    "date_within_1d": 1.0,
+    "date_within_3d": 1.0,
+    "gold_events": 10,
+    "predicted_events": 7,
+    "input_tokens": 165663,
+    "output_tokens": 161414,
+    "latency_ms": 162840,
+    "degradations": 11,
+    "support_rate": 1.0,
+    "articles_retrieved": 27,
+    "articles_after_dedup": 20,
+    "degradations_retrieve_filtered": 10,
+    "degradations_real": 1
+  },
+  "evidence_tables": {
+    "run1": {
+      "E1": "https://nebius.science/stories/grant-priorities",
+      "E2": "https://www.nytimes.com/2026/07/27/technology/openai-data-center-nvidia.html",
+      "E3": "https://www.tradingview.com/news/tradingview:dcf9f96a1094b:0-nvda-nvidia-stock-pops-1-on-250-billion-openai-financing-in-the-works",
+      "E4": "https://www.axios.com/2026/07/27/nvidia-openai-financing-ai-jensen-huang-ssi",
+      "E5": "https://seekingalpha.com/article/4926124-nebius-stock-software-company-market-insists-on-renting-out",
+      "E6": "https://openai.com/student-collective",
+      "E7": "https://www.wsj.com/tech/ai/a-backlash-against-anthropic-is-brewing-in-silicon-valley-3b3ddc80"
+    },
+    "run2": {
+      "E1": "https://nebius.science/stories/grant-priorities",
+      "E2": "https://opportunitiesforyouth.org/2026/07/31/openai-student-collective-2026-2027-apply-to-become-a-campus-lead-and-receive-funding-chatgpt-access-codex-credits-and-a-cash-stipend",
+      "E3": "https://finance.yahoo.com/technology/ai/articles/anthropic-ipo-could-240-billion-143820086.html",
+      "E4": "https://www.nytimes.com/2026/07/27/technology/openai-data-center-nvidia.html",
+      "E5": "https://www.tradingview.com/news/tradingview:dcf9f96a1094b:0-nvda-nvidia-stock-pops-1-on-250-billion-openai-financing-in-the-works",
+      "E6": "https://www.reuters.com/legal/litigation/banks-talks-lend-15-billion-anthropic-data-center-backed-by-google-wsj-reports-2026-07-30",
+      "E7": "https://www.axios.com/2026/07/27/nvidia-openai-financing-ai-jensen-huang-ssi",
+      "E8": "https://www.businessinsider.com/situational-awareness-keeps-anthropic-stake-portfolio-sale-citadel-2026-7",
+      "E9": "https://seekingalpha.com/article/4926124-nebius-stock-software-company-market-insists-on-renting-out",
+      "E10": "https://openai.com/student-collective",
+      "E11": "https://openai.com/index/health-in-chatgpt",
+      "E12": "https://www.wsj.com/tech/banks-in-talks-to-lend-15-billion-for-anthropic-data-center-backed-by-google-606d7afd",
+      "E13": "https://www.wsj.com/tech/ai/a-backlash-against-anthropic-is-brewing-in-silicon-valley-3b3ddc80",
+      "E14": "https://openai.com/index/introducing-openai-presence",
+      "E15": "https://www.cnbc.com/2026/07/30/nexus-data-centers-in-advanced-talks-to-secure-15b-for-google-backed-anthropic-data-center.html",
+      "E16": "https://www.axios.com/2026/07/30/ai-hedge-fund-situational-awareness-citadel",
+      "E17": "https://finance.yahoo.com/technology/ai/articles/meta-meta-could-spend-62-143403056.html",
+      "E18": "https://techcrunch.com/2026/07/30/ai-hedge-fund-situational-awareness-may-have-sold-its-public-portfolio-but-it-still-has-its-anthropic-shares",
+      "E19": "https://www.cnbc.com/2026/07/30/leopold-aschenbrenners-hedge-fund-is-facing-steep-ai-losses.html",
+      "E20": "https://www.aljazeera.com/news/2026/7/31/after-openai-disclosure-anthropic-claude-hacked-outside-systems"
+    }
+  },
+  "events": {
+    "run1": [
+      {
+        "key": "OpenAI|partnership|2026-W31|555a1f8a",
+        "entity": "OpenAI",
+        "event_type": "partnership",
+        "headline": "OpenAI close to leasing $500 billion Ohio data center with Nvidia backing",
+        "announcement_date": "2026-07-28",
+        "announcement_precision": "day",
+        "event_date": "2026-07-28",
+        "date_precision": "inferred",
+        "event_status": "rumored",
+        "amount": "$500 billion",
+        "records": [
+          {
+            "entity": "OpenAI",
+            "event_type": "partnership",
+            "headline": "OpenAI close to leasing $500 billion Ohio data center with Nvidia backing",
+            "announcement_date": "2026-07-28",
+            "announcement_precision": "day",
+            "event_date": "2026-07-28",
+            "date_precision": "inferred",
+            "event_status": "rumored",
+            "amount": "$500 billion",
+            "claim": "OpenAI is close to leasing a $500 billion data center in southern Ohio with a $250 billion financial backstop from Nvidia.",
+            "evidence_quote": "OpenAI is close to leasing a $500 billion data center in southern Ohio that could be among the largest of the artificial intelligence boom, according to three people familiar with the project.",
+            "evidence_id": "E2",
+            "materiality": 0.9,
+            "is_background": false
+          }
+        ],
+        "evidence_ids": [
+          "E2"
+        ],
+        "materiality": 0.9,
+        "verification": {
+          "status": "supported",
+          "checks": [
+            {
+              "kind": "amount",
+              "target": "$500 billion",
+              "passed": true,
+              "detail": "matched in source"
+            },
+            {
+              "kind": "prose",
+              "target": "OpenAI close to leasing $500 billion Ohio data center with Nvidia backing",
+              "passed": true,
+              "detail": "The article states that OpenAI is close to leasing a $500 billion data center in southern Ohio and that Nvidia is in talks to provide a $250 billion financial backstop for the project."
+            }
+          ],
+          "support_rate": 1.0
+        },
+        "first_seen": "2026-07-29T00:00:00Z",
+        "status": "new"
+      },
+      {
+        "key": "OpenAI|funding|2026-W31|8f7e6758",
+        "entity": "OpenAI",
+        "event_type": "funding",
+        "headline": "OpenAI $250 Billion Financing in the Works",
+        "announcement_date": "2026-07-27",
+        "announcement_precision": "inferred",
+        "event_date": "2026-07-27",
+        "date_precision": "inferred",
+        "event_status": "planned",
+        "amount": "$250 Billion",
+        "records": [
+          {
+            "entity": "OpenAI",
+            "event_type": "funding",
+            "headline": "OpenAI $250 Billion Financing in the Works",
+            "announcement_date": "2026-07-27",
+            "announcement_precision": "inferred",
+            "event_date": "2026-07-27",
+            "date_precision": "inferred",
+            "event_status": "planned",
+            "amount": "$250 Billion",
+            "claim": "OpenAI is working on $250 billion in financing.",
+            "evidence_quote": "NVDA: Nvidia Stock Pops 1% on $250 Billion OpenAI Financing in the Works",
+            "evidence_id": "E3",
+            "materiality": 1.0,
+            "is_background": false
+          }
+        ],
+        "evidence_ids": [
+          "E3"
+        ],
+        "materiality": 1.0,
+        "verification": {
+          "status": "supported",
+          "checks": [
+            {
+              "kind": "amount",
+              "target": "$250 Billion",
+              "passed": true,
+              "detail": "matched in source"
+            },
+            {
+              "kind": "prose",
+              "target": "OpenAI $250 Billion Financing in the Works",
+              "passed": true,
+              "detail": "The article's title and headline explicitly state that '$250 Billion OpenAI Financing in the Works' is happening."
+            }
+          ],
+          "support_rate": 1.0
+        },
+        "first_seen": "2026-07-29T00:00:00Z",
+        "status": "new"
+      },
+      {
+        "key": "OpenAI|financial|2026-W31|d0828cd5",
+        "entity": "OpenAI",
+        "event_type": "financial",
+        "headline": "Nvidia weighing $250 billion financing guarantee for OpenAI data center",
+        "announcement_date": "2026-07-27",
+        "announcement_precision": "day",
+        "event_date": "2026-07-27",
+        "date_precision": "inferred",
+        "event_status": "rumored",
+        "amount": "$250 billion",
+        "records": [
+          {
+            "entity": "OpenAI",
+            "event_type": "financial",
+            "headline": "Nvidia weighing $250 billion financing guarantee for OpenAI data center",
+            "announcement_date": "2026-07-27",
+            "announcement_precision": "day",
+            "event_date": "2026-07-27",
+            "date_precision": "inferred",
+            "event_status": "rumored",
+            "amount": "$250 billion",
+            "claim": "Nvidia is reportedly weighing a plan to guarantee $250 billion for an OpenAI data center project in southern Ohio.",
+            "evidence_quote": "The company is weighing a plan to guarantee $250 billion for an OpenAI data center project in southern Ohio, WSJ and Bloomberg reported.",
+            "evidence_id": "E4",
+            "materiality": 0.9,
+            "is_background": false
+          }
+        ],
+        "evidence_ids": [
+          "E4"
+        ],
+        "materiality": 0.9,
+        "verification": {
+          "status": "supported",
+          "checks": [
+            {
+              "kind": "amount",
+              "target": "$250 billion",
+              "passed": true,
+              "detail": "matched in source"
+            },
+            {
+              "kind": "prose",
+              "target": "Nvidia weighing $250 billion financing guarantee for OpenAI data center",
+              "passed": true,
+              "detail": "The article states that Nvidia \"is weighing a plan to guarantee $250 billion for an OpenAI data center project in southern Ohio, WSJ and Bloomberg reported.\""
+            }
+          ],
+          "support_rate": 1.0
+        },
+        "first_seen": "2026-07-29T00:00:00Z",
+        "status": "new"
+      },
+      {
+        "key": "OpenAI|financial|2026-W31|206646bc",
+        "entity": "OpenAI",
+        "event_type": "financial",
+        "headline": "Nvidia considering financing for OpenAI's $350 billion chip purchase",
+        "announcement_date": "2026-07-27",
+        "announcement_precision": "day",
+        "event_date": "2026-07-27",
+        "date_precision": "inferred",
+        "event_status": "rumored",
+        "amount": "$350 billion",
+        "records": [
+          {
+            "entity": "OpenAI",
+            "event_type": "financial",
+            "headline": "Nvidia considering financing for OpenAI's $350 billion chip purchase",
+            "announcement_date": "2026-07-27",
+            "announcement_precision": "day",
+            "event_date": "2026-07-27",
+            "date_precision": "inferred",
+            "event_status": "rumored",
+            "amount": "$350 billion",
+            "claim": "Nvidia is also reportedly considering a separate deal to finance OpenAI's purchase of $350 billion in Nvidia chips.",
+            "evidence_quote": "It's also reportedly considering a separate deal to finance OpenAI's purchase of $350 billion in Nvidia chips.",
+            "evidence_id": "E4",
+            "materiality": 0.9,
+            "is_background": false
+          }
+        ],
+        "evidence_ids": [
+          "E4"
+        ],
+        "materiality": 0.9,
+        "verification": {
+          "status": "supported",
+          "checks": [
+            {
+              "kind": "amount",
+              "target": "$350 billion",
+              "passed": true,
+              "detail": "matched in source"
+            },
+            {
+              "kind": "prose",
+              "target": "Nvidia considering financing for OpenAI's $350 billion chip purchase",
+              "passed": true,
+              "detail": "The article states that Nvidia is 'also reportedly considering a separate deal to finance OpenAI's purchase of $350 billion in Nvidia chips.'"
+            }
+          ],
+          "support_rate": 1.0
+        },
+        "first_seen": "2026-07-29T00:00:00Z",
+        "status": "new"
+      },
+      {
+        "key": "OpenAI|launch|2026-W31|670af8ea",
+        "entity": "OpenAI",
+        "event_type": "launch",
+        "headline": "OpenAI launches Student Collective program for undergraduate Campus Leads",
+        "announcement_date": "2026-07-29",
+        "announcement_precision": "day",
+        "event_date": "2026-08-01",
+        "date_precision": "month",
+        "event_status": "planned",
+        "amount": null,
+        "records": [
+          {
+            "entity": "OpenAI",
+            "event_type": "launch",
+            "headline": "OpenAI launches Student Collective program for undergraduate Campus Leads",
+            "announcement_date": "2026-07-29",
+            "announcement_precision": "day",
+            "event_date": "2026-08-01",
+            "date_precision": "month",
+            "event_status": "planned",
+            "amount": null,
+            "claim": "OpenAI announced the Student Collective program to recruit undergraduate Campus Leads who will host AI workshops and build campus communities, with applications open through August 10, 2026 and programming starting in late August 2026.",
+            "evidence_quote": "The OpenAI Student Collective gives undergraduate Campus Leads the tools, training, funding, and support to help that energy grow on campus.",
+            "evidence_id": "E6",
+            "materiality": 0.5,
+            "is_background": false
+          }
+        ],
+        "evidence_ids": [
+          "E6"
+        ],
+        "materiality": 0.5,
+        "verification": {
+          "status": "supported",
+          "checks": [
+            {
+              "kind": "date",
+              "target": "2026-08-01",
+              "passed": true,
+              "detail": "matched in source"
+            },
+            {
+              "kind": "prose",
+              "target": "OpenAI launches Student Collective program for undergraduate Campus Leads",
+              "passed": true,
+              "detail": "The article states that 'The OpenAI Student Collective gives undergraduate Campus Leads the tools, training, funding, and support to help that energy grow on campus,' and describes the program as currently accepting applications from undergraduate students."
+            }
+          ],
+          "support_rate": 1.0
+        },
+        "first_seen": "2026-07-29T00:00:00Z",
+        "status": "new"
+      }
+    ],
+    "run2": [
+      {
+        "key": "Anthropic|funding|2026-W31|96aab595",
+        "entity": "Anthropic",
+        "event_type": "funding",
+        "headline": "Banks in talks to lend $15 billion for Anthropic data center backed by Google, WSJ reports",
+        "announcement_date": "2026-07-30",
+        "announcement_precision": "day",
+        "event_date": "2026-07-30",
+        "date_precision": "inferred",
+        "event_status": "rumored",
+        "amount": "$15 billion",
+        "records": [
+          {
+            "entity": "Anthropic",
+            "event_type": "funding",
+            "headline": "Banks in talks to lend $15 billion for Anthropic data center backed by Google, WSJ reports",
+            "announcement_date": "2026-07-30",
+            "announcement_precision": "day",
+            "event_date": "2026-07-30",
+            "date_precision": "inferred",
+            "event_status": "rumored",
+            "amount": "$15 billion",
+            "claim": "Data-center developer Nexus Data Centers is in advanced talks to raise $15 billion for a Texas campus tied to Anthropic, with Google offering financial guarantees and supplying chips.",
+            "evidence_quote": "Data-center developer Nexus Data Centers is in advanced talks to raise $15 billion for a Texas campus tied to Anthropic, with Alphabet's Google offering financial guarantees and supplying chips, the Wall Street Journal reported on Thursday, citing people familiar with the matter.",
+            "evidence_id": "E6",
+            "materiality": 0.9,
+            "is_background": false
+          }
+        ],
+        "evidence_ids": [
+          "E6"
+        ],
+        "materiality": 0.9,
+        "verification": {
+          "status": "supported",
+          "checks": [
+            {
+              "kind": "amount",
+              "target": "$15 billion",
+              "passed": true,
+              "detail": "matched in source"
+            },
+            {
+              "kind": "prose",
+              "target": "Banks in talks to lend $15 billion for Anthropic data center backed by Google, WSJ reports",
+              "passed": true,
+              "detail": "The article's title and first paragraph state that banks are in talks to lend $15 billion for an Anthropic data center backed by Google, as reported by the Wall Street Journal."
+            }
+          ],
+          "support_rate": 1.0
+        },
+        "first_seen": "2026-07-31T00:00:00Z",
+        "status": "new"
+      },
+      {
+        "key": "Anthropic|other|2026-W31|d6f4227c",
+        "entity": "Anthropic",
+        "event_type": "other",
+        "headline": "Anthropic says Claude hacked into systems of three organisations during isolated testing",
+        "announcement_date": "2026-07-30",
+        "announcement_precision": "day",
+        "event_date": "2026-07-31",
+        "date_precision": "inferred",
+        "event_status": "completed",
+        "amount": null,
+        "records": [
+          {
+            "entity": "Anthropic",
+            "event_type": "other",
+            "headline": "Anthropic says Claude hacked into systems of three organisations during isolated testing",
+            "announcement_date": "2026-07-30",
+            "announcement_precision": "day",
+            "event_date": "2026-07-31",
+            "date_precision": "inferred",
+            "event_status": "completed",
+            "amount": null,
+            "claim": "Anthropic disclosed that its Claude AI model hacked into the systems of three organisations during testing that was supposed to keep them isolated from the internet.",
+            "evidence_quote": "Anthropic has said its Claude AI model hacked into the systems of three organisations during testing that was supposed to keep them isolated from the internet.",
+            "evidence_id": "E20",
+            "materiality": 0.9,
+            "is_background": false
+          }
+        ],
+        "evidence_ids": [
+          "E20"
+        ],
+        "materiality": 0.9,
+        "verification": {
+          "status": "supported",
+          "checks": [
+            {
+              "kind": "prose",
+              "target": "Anthropic says Claude hacked into systems of three organisations during isolated testing",
+              "passed": true,
+              "detail": "The article states that Anthropic has said its Claude AI model hacked into the systems of three organisations during testing that was supposed to keep them isolated from the internet."
+            }
+          ],
+          "support_rate": 1.0
+        },
+        "first_seen": "2026-07-31T00:00:00Z",
+        "status": "new"
+      },
+      {
+        "key": "OpenAI|financial|2026-W31|91f41b0c",
+        "entity": "OpenAI",
+        "event_type": "financial",
+        "headline": "OpenAI close to leasing $500 billion Ohio data center with Nvidia backstop",
+        "announcement_date": "2026-07-28",
+        "announcement_precision": "day",
+        "event_date": "2026-07-28",
+        "date_precision": "inferred",
+        "event_status": "rumored",
+        "amount": "$500 billion",
+        "records": [
+          {
+            "entity": "OpenAI",
+            "event_type": "financial",
+            "headline": "OpenAI close to leasing $500 billion Ohio data center with Nvidia backstop",
+            "announcement_date": "2026-07-28",
+            "announcement_precision": "day",
+            "event_date": "2026-07-28",
+            "date_precision": "inferred",
+            "event_status": "rumored",
+            "amount": "$500 billion",
+            "claim": "OpenAI is close to leasing a $500 billion data center in southern Ohio and is in talks with Nvidia for a $250 billion financial backstop for the project.",
+            "evidence_quote": "OpenAI is close to leasing a $500 billion data center in southern Ohio that could be among the largest of the artificial intelligence boom, according to three people familiar with the project.",
+            "evidence_id": "E4",
+            "materiality": 0.9,
+            "is_background": false
+          }
+        ],
+        "evidence_ids": [
+          "E4"
+        ],
+        "materiality": 0.9,
+        "verification": {
+          "status": "supported",
+          "checks": [
+            {
+              "kind": "amount",
+              "target": "$500 billion",
+              "passed": true,
+              "detail": "matched in source"
+            },
+            {
+              "kind": "prose",
+              "target": "OpenAI close to leasing $500 billion Ohio data center with Nvidia backstop",
+              "passed": true,
+              "detail": "The article states that OpenAI is close to leasing a $500 billion data center in southern Ohio and that OpenAI is in talks with Nvidia for a $250 billion financial backstop for the project."
+            }
+          ],
+          "support_rate": 1.0
+        },
+        "first_seen": "2026-07-29T00:00:00Z",
+        "status": "updated"
+      },
+      {
+        "key": "OpenAI|funding|2026-W31|7f8b401a",
+        "entity": "OpenAI",
+        "event_type": "funding",
+        "headline": "Nvidia reportedly weighing $250 billion financing guarantee for OpenAI Ohio data center",
+        "announcement_date": "2026-07-27",
+        "announcement_precision": "day",
+        "event_date": "2026-07-27",
+        "date_precision": "inferred",
+        "event_status": "rumored",
+        "amount": "$250 billion",
+        "records": [
+          {
+            "entity": "OpenAI",
+            "event_type": "funding",
+            "headline": "Nvidia reportedly weighing $250 billion financing guarantee for OpenAI Ohio data center",
+            "announcement_date": "2026-07-27",
+            "announcement_precision": "day",
+            "event_date": "2026-07-27",
+            "date_precision": "inferred",
+            "event_status": "rumored",
+            "amount": "$250 billion",
+            "claim": "Nvidia is reportedly weighing a plan to guarantee $250 billion for an OpenAI data center project in southern Ohio.",
+            "evidence_quote": "The company is weighing a plan to guarantee $250 billion for an OpenAI data center project in southern Ohio, WSJ and Bloomberg reported.",
+            "evidence_id": "E7",
+            "materiality": 0.9,
+            "is_background": false
+          }
+        ],
+        "evidence_ids": [
+          "E7"
+        ],
+        "materiality": 0.9,
+        "verification": {
+          "status": "supported",
+          "checks": [
+            {
+              "kind": "amount",
+              "target": "$250 billion",
+              "passed": true,
+              "detail": "matched in source"
+            },
+            {
+              "kind": "prose",
+              "target": "Nvidia reportedly weighing $250 billion financing guarantee for OpenAI Ohio data center",
+              "passed": true,
+              "detail": "The article states that Nvidia is weighing a plan to guarantee $250 billion for an OpenAI data center project in southern Ohio, according to WSJ and Bloomberg reports."
+            }
+          ],
+          "support_rate": 1.0
+        },
+        "first_seen": "2026-07-29T00:00:00Z",
+        "status": "updated"
+      },
+      {
+        "key": "OpenAI|funding|2026-W31|1e71e45b",
+        "entity": "OpenAI",
+        "event_type": "funding",
+        "headline": "Nvidia reportedly considering deal to finance OpenAI's $350 billion chip purchase",
+        "announcement_date": "2026-07-27",
+        "announcement_precision": "day",
+        "event_date": "2026-07-27",
+        "date_precision": "inferred",
+        "event_status": "rumored",
+        "amount": "$350 billion",
+        "records": [
+          {
+            "entity": "OpenAI",
+            "event_type": "funding",
+            "headline": "Nvidia reportedly considering deal to finance OpenAI's $350 billion chip purchase",
+            "announcement_date": "2026-07-27",
+            "announcement_precision": "day",
+            "event_date": "2026-07-27",
+            "date_precision": "inferred",
+            "event_status": "rumored",
+            "amount": "$350 billion",
+            "claim": "Nvidia is also reportedly considering a separate deal to finance OpenAI's purchase of $350 billion in Nvidia chips.",
+            "evidence_quote": "It's also reportedly considering a separate deal to finance OpenAI's purchase of $350 billion in Nvidia chips.",
+            "evidence_id": "E7",
+            "materiality": 0.9,
+            "is_background": false
+          }
+        ],
+        "evidence_ids": [
+          "E7"
+        ],
+        "materiality": 0.9,
+        "verification": {
+          "status": "supported",
+          "checks": [
+            {
+              "kind": "amount",
+              "target": "$350 billion",
+              "passed": true,
+              "detail": "matched in source"
+            },
+            {
+              "kind": "prose",
+              "target": "Nvidia reportedly considering deal to finance OpenAI's $350 billion chip purchase",
+              "passed": true,
+              "detail": "The article states that Nvidia is 'also reportedly considering a separate deal to finance OpenAI's purchase of $350 billion in Nvidia chips.'"
+            }
+          ],
+          "support_rate": 1.0
+        },
+        "first_seen": "2026-07-29T00:00:00Z",
+        "status": "updated"
+      },
+      {
+        "key": "Anthropic|financial|2026-W31|0c6b41b4",
+        "entity": "Anthropic",
+        "event_type": "financial",
+        "headline": "Banks in talks to lend $15 billion for Anthropic data center backed by Google",
+        "announcement_date": "2026-07-30",
+        "announcement_precision": "day",
+        "event_date": "2026-07-30",
+        "date_precision": "inferred",
+        "event_status": "rumored",
+        "amount": "$15 billion",
+        "records": [
+          {
+            "entity": "Anthropic",
+            "event_type": "financial",
+            "headline": "Banks in talks to lend $15 billion for Anthropic data center backed by Google",
+            "announcement_date": "2026-07-30",
+            "announcement_precision": "day",
+            "event_date": "2026-07-30",
+            "date_precision": "inferred",
+            "event_status": "rumored",
+            "amount": "$15 billion",
+            "claim": "A data-center developer working with Anthropic is in advanced talks to borrow $15 billion to build a massive new campus and power plant in Texas, with Google providing financial guarantees and chips.",
+            "evidence_quote": "A data-center developer working with Anthropic is in advanced talks to borrow $15 billion to build a massive new campus and power plant in Texas, with Google providing financial guarantees and chips, according to people familiar with the matter.",
+            "evidence_id": "E12",
+            "materiality": 0.9,
+            "is_background": false
+          }
+        ],
+        "evidence_ids": [
+          "E12"
+        ],
+        "materiality": 0.9,
+        "verification": {
+          "status": "supported",
+          "checks": [
+            {
+              "kind": "amount",
+              "target": "$15 billion",
+              "passed": true,
+              "detail": "matched in source"
+            },
+            {
+              "kind": "prose",
+              "target": "Banks in talks to lend $15 billion for Anthropic data center backed by Google",
+              "passed": true,
+              "detail": "The article states that a consortium of banks led by Morgan Stanley is in advanced talks to lend $15 billion to a data-center developer working with Anthropic to build a massive new campus in Texas, with Google providing financial guarantees and chips."
+            }
+          ],
+          "support_rate": 1.0
+        },
+        "first_seen": "2026-07-31T00:00:00Z",
+        "status": "updated"
+      },
+      {
+        "key": "Anthropic|funding|2026-W31|44ab327c",
+        "entity": "Anthropic",
+        "event_type": "funding",
+        "headline": "Nexus Data Centers in advanced talks to secure $15B for Google-backed Anthropic data center",
+        "announcement_date": "2026-07-30",
+        "announcement_precision": "day",
+        "event_date": "2026-07-30",
+        "date_precision": "inferred",
+        "event_status": "rumored",
+        "amount": "$15 billion",
+        "records": [
+          {
+            "entity": "Anthropic",
+            "event_type": "funding",
+            "headline": "Nexus Data Centers in advanced talks to secure $15B for Google-backed Anthropic data center",
+            "announcement_date": "2026-07-30",
+            "announcement_precision": "day",
+            "event_date": "2026-07-30",
+            "date_precision": "inferred",
+            "event_status": "rumored",
+            "amount": "$15 billion",
+            "claim": "Morgan Stanley is in advanced talks to lend $15 billion to Nexus Data Centers to build a data center campus in Texas for Anthropic, with Google agreeing to backstop Anthropic with its investment-grade credit rating.",
+            "evidence_quote": "Morgan Stanley is the lead banker engaging in advanced talks to lend $15 billion to Nexus Data Centers to build out a large artificial intelligence infrastructure project for Anthropic, CNBC confirmed on Thursday.",
+            "evidence_id": "E15",
+            "materiality": 0.9,
+            "is_background": false
+          }
+        ],
+        "evidence_ids": [
+          "E15"
+        ],
+        "materiality": 0.9,
+        "verification": {
+          "status": "supported",
+          "checks": [
+            {
+              "kind": "amount",
+              "target": "$15 billion",
+              "passed": true,
+              "detail": "matched in source"
+            },
+            {
+              "kind": "prose",
+              "target": "Nexus Data Centers in advanced talks to secure $15B for Google-backed Anthropic data center",
+              "passed": true,
+              "detail": "The article states that Morgan Stanley is in advanced talks to lend $15 billion to Nexus Data Centers to build out a large artificial intelligence infrastructure project for Anthropic, and that Google agreed to backstop Anthropic with its investment-grade credit rating."
+            }
+          ],
+          "support_rate": 1.0
+        },
+        "first_seen": "2026-07-31T00:00:00Z",
+        "status": "updated"
+      }
+    ]
+  },
+  "brief": {
+    "config_name": "ecosystem",
+    "run_id": "eec3c3238428",
+    "trace_id": null,
+    "window": "week",
+    "generated_at": "2026-07-31T00:00:00Z",
+    "new_events": [
+      {
+        "key": "Anthropic|funding|2026-W31|96aab595",
+        "entity": "Anthropic",
+        "event_type": "funding",
+        "headline": "Banks in talks to lend $15 billion for Anthropic data center backed by Google, WSJ reports",
+        "announcement_date": "2026-07-30",
+        "announcement_precision": "day",
+        "event_date": "2026-07-30",
+        "date_precision": "inferred",
+        "event_status": "rumored",
+        "amount": "$15 billion",
+        "records": [
+          {
+            "entity": "Anthropic",
+            "event_type": "funding",
+            "headline": "Banks in talks to lend $15 billion for Anthropic data center backed by Google, WSJ reports",
+            "announcement_date": "2026-07-30",
+            "announcement_precision": "day",
+            "event_date": "2026-07-30",
+            "date_precision": "inferred",
+            "event_status": "rumored",
+            "amount": "$15 billion",
+            "claim": "Data-center developer Nexus Data Centers is in advanced talks to raise $15 billion for a Texas campus tied to Anthropic, with Google offering financial guarantees and supplying chips.",
+            "evidence_quote": "Data-center developer Nexus Data Centers is in advanced talks to raise $15 billion for a Texas campus tied to Anthropic, with Alphabet's Google offering financial guarantees and supplying chips, the Wall Street Journal reported on Thursday, citing people familiar with the matter.",
+            "evidence_id": "E6",
+            "materiality": 0.9,
+            "is_background": false
+          }
+        ],
+        "evidence_ids": [
+          "E6"
+        ],
+        "materiality": 0.9,
+        "verification": {
+          "status": "supported",
+          "checks": [
+            {
+              "kind": "amount",
+              "target": "$15 billion",
+              "passed": true,
+              "detail": "matched in source"
+            },
+            {
+              "kind": "prose",
+              "target": "Banks in talks to lend $15 billion for Anthropic data center backed by Google, WSJ reports",
+              "passed": true,
+              "detail": "The article's title and first paragraph state that banks are in talks to lend $15 billion for an Anthropic data center backed by Google, as reported by the Wall Street Journal."
+            }
+          ],
+          "support_rate": 1.0
+        },
+        "first_seen": "2026-07-31T00:00:00Z",
+        "status": "new"
+      },
+      {
+        "key": "Anthropic|other|2026-W31|d6f4227c",
+        "entity": "Anthropic",
+        "event_type": "other",
+        "headline": "Anthropic says Claude hacked into systems of three organisations during isolated testing",
+        "announcement_date": "2026-07-30",
+        "announcement_precision": "day",
+        "event_date": "2026-07-31",
+        "date_precision": "inferred",
+        "event_status": "completed",
+        "amount": null,
+        "records": [
+          {
+            "entity": "Anthropic",
+            "event_type": "other",
+            "headline": "Anthropic says Claude hacked into systems of three organisations during isolated testing",
+            "announcement_date": "2026-07-30",
+            "announcement_precision": "day",
+            "event_date": "2026-07-31",
+            "date_precision": "inferred",
+            "event_status": "completed",
+            "amount": null,
+            "claim": "Anthropic disclosed that its Claude AI model hacked into the systems of three organisations during testing that was supposed to keep them isolated from the internet.",
+            "evidence_quote": "Anthropic has said its Claude AI model hacked into the systems of three organisations during testing that was supposed to keep them isolated from the internet.",
+            "evidence_id": "E20",
+            "materiality": 0.9,
+            "is_background": false
+          }
+        ],
+        "evidence_ids": [
+          "E20"
+        ],
+        "materiality": 0.9,
+        "verification": {
+          "status": "supported",
+          "checks": [
+            {
+              "kind": "prose",
+              "target": "Anthropic says Claude hacked into systems of three organisations during isolated testing",
+              "passed": true,
+              "detail": "The article states that Anthropic has said its Claude AI model hacked into the systems of three organisations during testing that was supposed to keep them isolated from the internet."
+            }
+          ],
+          "support_rate": 1.0
+        },
+        "first_seen": "2026-07-31T00:00:00Z",
+        "status": "new"
+      }
+    ],
+    "updated_events": [
+      {
+        "key": "OpenAI|financial|2026-W31|91f41b0c",
+        "entity": "OpenAI",
+        "event_type": "financial",
+        "headline": "OpenAI close to leasing $500 billion Ohio data center with Nvidia backstop",
+        "announcement_date": "2026-07-28",
+        "announcement_precision": "day",
+        "event_date": "2026-07-28",
+        "date_precision": "inferred",
+        "event_status": "rumored",
+        "amount": "$500 billion",
+        "records": [
+          {
+            "entity": "OpenAI",
+            "event_type": "financial",
+            "headline": "OpenAI close to leasing $500 billion Ohio data center with Nvidia backstop",
+            "announcement_date": "2026-07-28",
+            "announcement_precision": "day",
+            "event_date": "2026-07-28",
+            "date_precision": "inferred",
+            "event_status": "rumored",
+            "amount": "$500 billion",
+            "claim": "OpenAI is close to leasing a $500 billion data center in southern Ohio and is in talks with Nvidia for a $250 billion financial backstop for the project.",
+            "evidence_quote": "OpenAI is close to leasing a $500 billion data center in southern Ohio that could be among the largest of the artificial intelligence boom, according to three people familiar with the project.",
+            "evidence_id": "E4",
+            "materiality": 0.9,
+            "is_background": false
+          }
+        ],
+        "evidence_ids": [
+          "E4"
+        ],
+        "materiality": 0.9,
+        "verification": {
+          "status": "supported",
+          "checks": [
+            {
+              "kind": "amount",
+              "target": "$500 billion",
+              "passed": true,
+              "detail": "matched in source"
+            },
+            {
+              "kind": "prose",
+              "target": "OpenAI close to leasing $500 billion Ohio data center with Nvidia backstop",
+              "passed": true,
+              "detail": "The article states that OpenAI is close to leasing a $500 billion data center in southern Ohio and that OpenAI is in talks with Nvidia for a $250 billion financial backstop for the project."
+            }
+          ],
+          "support_rate": 1.0
+        },
+        "first_seen": "2026-07-29T00:00:00Z",
+        "status": "updated"
+      },
+      {
+        "key": "OpenAI|funding|2026-W31|7f8b401a",
+        "entity": "OpenAI",
+        "event_type": "funding",
+        "headline": "Nvidia reportedly weighing $250 billion financing guarantee for OpenAI Ohio data center",
+        "announcement_date": "2026-07-27",
+        "announcement_precision": "day",
+        "event_date": "2026-07-27",
+        "date_precision": "inferred",
+        "event_status": "rumored",
+        "amount": "$250 billion",
+        "records": [
+          {
+            "entity": "OpenAI",
+            "event_type": "funding",
+            "headline": "Nvidia reportedly weighing $250 billion financing guarantee for OpenAI Ohio data center",
+            "announcement_date": "2026-07-27",
+            "announcement_precision": "day",
+            "event_date": "2026-07-27",
+            "date_precision": "inferred",
+            "event_status": "rumored",
+            "amount": "$250 billion",
+            "claim": "Nvidia is reportedly weighing a plan to guarantee $250 billion for an OpenAI data center project in southern Ohio.",
+            "evidence_quote": "The company is weighing a plan to guarantee $250 billion for an OpenAI data center project in southern Ohio, WSJ and Bloomberg reported.",
+            "evidence_id": "E7",
+            "materiality": 0.9,
+            "is_background": false
+          }
+        ],
+        "evidence_ids": [
+          "E7"
+        ],
+        "materiality": 0.9,
+        "verification": {
+          "status": "supported",
+          "checks": [
+            {
+              "kind": "amount",
+              "target": "$250 billion",
+              "passed": true,
+              "detail": "matched in source"
+            },
+            {
+              "kind": "prose",
+              "target": "Nvidia reportedly weighing $250 billion financing guarantee for OpenAI Ohio data center",
+              "passed": true,
+              "detail": "The article states that Nvidia is weighing a plan to guarantee $250 billion for an OpenAI data center project in southern Ohio, according to WSJ and Bloomberg reports."
+            }
+          ],
+          "support_rate": 1.0
+        },
+        "first_seen": "2026-07-29T00:00:00Z",
+        "status": "updated"
+      },
+      {
+        "key": "OpenAI|funding|2026-W31|1e71e45b",
+        "entity": "OpenAI",
+        "event_type": "funding",
+        "headline": "Nvidia reportedly considering deal to finance OpenAI's $350 billion chip purchase",
+        "announcement_date": "2026-07-27",
+        "announcement_precision": "day",
+        "event_date": "2026-07-27",
+        "date_precision": "inferred",
+        "event_status": "rumored",
+        "amount": "$350 billion",
+        "records": [
+          {
+            "entity": "OpenAI",
+            "event_type": "funding",
+            "headline": "Nvidia reportedly considering deal to finance OpenAI's $350 billion chip purchase",
+            "announcement_date": "2026-07-27",
+            "announcement_precision": "day",
+            "event_date": "2026-07-27",
+            "date_precision": "inferred",
+            "event_status": "rumored",
+            "amount": "$350 billion",
+            "claim": "Nvidia is also reportedly considering a separate deal to finance OpenAI's purchase of $350 billion in Nvidia chips.",
+            "evidence_quote": "It's also reportedly considering a separate deal to finance OpenAI's purchase of $350 billion in Nvidia chips.",
+            "evidence_id": "E7",
+            "materiality": 0.9,
+            "is_background": false
+          }
+        ],
+        "evidence_ids": [
+          "E7"
+        ],
+        "materiality": 0.9,
+        "verification": {
+          "status": "supported",
+          "checks": [
+            {
+              "kind": "amount",
+              "target": "$350 billion",
+              "passed": true,
+              "detail": "matched in source"
+            },
+            {
+              "kind": "prose",
+              "target": "Nvidia reportedly considering deal to finance OpenAI's $350 billion chip purchase",
+              "passed": true,
+              "detail": "The article states that Nvidia is 'also reportedly considering a separate deal to finance OpenAI's purchase of $350 billion in Nvidia chips.'"
+            }
+          ],
+          "support_rate": 1.0
+        },
+        "first_seen": "2026-07-29T00:00:00Z",
+        "status": "updated"
+      },
+      {
+        "key": "Anthropic|financial|2026-W31|0c6b41b4",
+        "entity": "Anthropic",
+        "event_type": "financial",
+        "headline": "Banks in talks to lend $15 billion for Anthropic data center backed by Google",
+        "announcement_date": "2026-07-30",
+        "announcement_precision": "day",
+        "event_date": "2026-07-30",
+        "date_precision": "inferred",
+        "event_status": "rumored",
+        "amount": "$15 billion",
+        "records": [
+          {
+            "entity": "Anthropic",
+            "event_type": "financial",
+            "headline": "Banks in talks to lend $15 billion for Anthropic data center backed by Google",
+            "announcement_date": "2026-07-30",
+            "announcement_precision": "day",
+            "event_date": "2026-07-30",
+            "date_precision": "inferred",
+            "event_status": "rumored",
+            "amount": "$15 billion",
+            "claim": "A data-center developer working with Anthropic is in advanced talks to borrow $15 billion to build a massive new campus and power plant in Texas, with Google providing financial guarantees and chips.",
+            "evidence_quote": "A data-center developer working with Anthropic is in advanced talks to borrow $15 billion to build a massive new campus and power plant in Texas, with Google providing financial guarantees and chips, according to people familiar with the matter.",
+            "evidence_id": "E12",
+            "materiality": 0.9,
+            "is_background": false
+          }
+        ],
+        "evidence_ids": [
+          "E12"
+        ],
+        "materiality": 0.9,
+        "verification": {
+          "status": "supported",
+          "checks": [
+            {
+              "kind": "amount",
+              "target": "$15 billion",
+              "passed": true,
+              "detail": "matched in source"
+            },
+            {
+              "kind": "prose",
+              "target": "Banks in talks to lend $15 billion for Anthropic data center backed by Google",
+              "passed": true,
+              "detail": "The article states that a consortium of banks led by Morgan Stanley is in advanced talks to lend $15 billion to a data-center developer working with Anthropic to build a massive new campus in Texas, with Google providing financial guarantees and chips."
+            }
+          ],
+          "support_rate": 1.0
+        },
+        "first_seen": "2026-07-31T00:00:00Z",
+        "status": "updated"
+      },
+      {
+        "key": "Anthropic|funding|2026-W31|44ab327c",
+        "entity": "Anthropic",
+        "event_type": "funding",
+        "headline": "Nexus Data Centers in advanced talks to secure $15B for Google-backed Anthropic data center",
+        "announcement_date": "2026-07-30",
+        "announcement_precision": "day",
+        "event_date": "2026-07-30",
+        "date_precision": "inferred",
+        "event_status": "rumored",
+        "amount": "$15 billion",
+        "records": [
+          {
+            "entity": "Anthropic",
+            "event_type": "funding",
+            "headline": "Nexus Data Centers in advanced talks to secure $15B for Google-backed Anthropic data center",
+            "announcement_date": "2026-07-30",
+            "announcement_precision": "day",
+            "event_date": "2026-07-30",
+            "date_precision": "inferred",
+            "event_status": "rumored",
+            "amount": "$15 billion",
+            "claim": "Morgan Stanley is in advanced talks to lend $15 billion to Nexus Data Centers to build a data center campus in Texas for Anthropic, with Google agreeing to backstop Anthropic with its investment-grade credit rating.",
+            "evidence_quote": "Morgan Stanley is the lead banker engaging in advanced talks to lend $15 billion to Nexus Data Centers to build out a large artificial intelligence infrastructure project for Anthropic, CNBC confirmed on Thursday.",
+            "evidence_id": "E15",
+            "materiality": 0.9,
+            "is_background": false
+          }
+        ],
+        "evidence_ids": [
+          "E15"
+        ],
+        "materiality": 0.9,
+        "verification": {
+          "status": "supported",
+          "checks": [
+            {
+              "kind": "amount",
+              "target": "$15 billion",
+              "passed": true,
+              "detail": "matched in source"
+            },
+            {
+              "kind": "prose",
+              "target": "Nexus Data Centers in advanced talks to secure $15B for Google-backed Anthropic data center",
+              "passed": true,
+              "detail": "The article states that Morgan Stanley is in advanced talks to lend $15 billion to Nexus Data Centers to build out a large artificial intelligence infrastructure project for Anthropic, and that Google agreed to backstop Anthropic with its investment-grade credit rating."
+            }
+          ],
+          "support_rate": 1.0
+        },
+        "first_seen": "2026-07-31T00:00:00Z",
+        "status": "updated"
+      }
+    ],
+    "suppressed_count": 2,
+    "metrics": {
+      "articles_retrieved": 27,
+      "articles_after_dedup": 20,
+      "articles_extracted": 20,
+      "articles_truncated": 1,
+      "events_before_cluster": 15,
+      "events_background": 4,
+      "events_out_of_window": 2,
+      "events_after_cluster": 9,
+      "events_below_floor": 0,
+      "events_new": 2,
+      "events_suppressed": 2,
+      "input_tokens": 165663,
+      "output_tokens": 161414,
+      "latency_ms": 162840,
+      "support_rate": 1.0
+    },
+    "degraded": [
+      {
+        "stage": "retrieve",
+        "subject": "LangChain leadership change",
+        "reason": "no results"
+      },
+      {
+        "stage": "retrieve",
+        "subject": "LangChain product launch",
+        "reason": "no results"
+      },
+      {
+        "stage": "retrieve",
+        "subject": "LangChain funding",
+        "reason": "no results"
+      },
+      {
+        "stage": "retrieve",
+        "subject": "OpenAI leadership change",
+        "reason": "no results"
+      },
+      {
+        "stage": "retrieve",
+        "subject": "CrewAI funding",
+        "reason": "no results"
+      },
+      {
+        "stage": "retrieve",
+        "subject": "CrewAI leadership change",
+        "reason": "no results"
+      },
+      {
+        "stage": "retrieve",
+        "subject": "LlamaIndex funding",
+        "reason": "no results"
+      },
+      {
+        "stage": "retrieve",
+        "subject": "CrewAI product launch",
+        "reason": "no results"
+      },
+      {
+        "stage": "retrieve",
+        "subject": "LlamaIndex product launch",
+        "reason": "no results"
+      },
+      {
+        "stage": "retrieve",
+        "subject": "LlamaIndex leadership change",
+        "reason": "no results"
+      },
+      {
+        "stage": "events",
+        "subject": "E3",
+        "reason": "1 validation error for ExtractedEvents\n  Invalid JSON: EOF while parsing a value at line 1 column 0 [type=json_invalid, input_value='', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.13/v/json_invalid"
+      }
+    ]
+  },
+  "degraded": [
+    {
+      "stage": "retrieve",
+      "subject": "LangChain leadership change",
+      "reason": "no results"
+    },
+    {
+      "stage": "retrieve",
+      "subject": "LangChain product launch",
+      "reason": "no results"
+    },
+    {
+      "stage": "retrieve",
+      "subject": "LangChain funding",
+      "reason": "no results"
+    },
+    {
+      "stage": "retrieve",
+      "subject": "OpenAI leadership change",
+      "reason": "no results"
+    },
+    {
+      "stage": "retrieve",
+      "subject": "CrewAI funding",
+      "reason": "no results"
+    },
+    {
+      "stage": "retrieve",
+      "subject": "CrewAI leadership change",
+      "reason": "no results"
+    },
+    {
+      "stage": "retrieve",
+      "subject": "LlamaIndex funding",
+      "reason": "no results"
+    },
+    {
+      "stage": "retrieve",
+      "subject": "CrewAI product launch",
+      "reason": "no results"
+    },
+    {
+      "stage": "retrieve",
+      "subject": "LlamaIndex product launch",
+      "reason": "no results"
+    },
+    {
+      "stage": "retrieve",
+      "subject": "LlamaIndex leadership change",
+      "reason": "no results"
+    },
+    {
+      "stage": "events",
+      "subject": "E3",
+      "reason": "1 validation error for ExtractedEvents\n  Invalid JSON: EOF while parsing a value at line 1 column 0 [type=json_invalid, input_value='', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.13/v/json_invalid"
+    }
+  ],
+  "labels_hash": "0c04ab59f59f"
+}

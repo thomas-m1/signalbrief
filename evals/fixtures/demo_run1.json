@@ -1,0 +1,100 @@
+{
+  "planned_queries": [
+    "Quillmoor Robotics funding",
+    "Quillmoor Robotics leadership",
+    "Veltrane Analytics acquisition",
+    "Veltrane Analytics news"
+  ],
+  "search_responses": {
+    "Quillmoor Robotics funding": {
+      "query": "Quillmoor Robotics funding",
+      "follow_up_questions": null,
+      "answer": null,
+      "images": [],
+      "results": [
+        {
+          "url": "https://roboticsbeat.example/2026/07/23/quillmoor-robotics-raises-40m-series-b",
+          "title": "Quillmoor Robotics raises $40 million Series B to scale warehouse picking arms",
+          "content": "Quillmoor Robotics, a Pittsburgh startup that builds robotic arms for picking individual items in warehouses, has raised $40 million in a Series B round led by Ferngate Ventures.",
+          "score": 0.94,
+          "published_date": "Thu, 23 Jul 2026 14:05:00 GMT",
+          "raw_content": null
+        },
+        {
+          "url": "https://thefundingwire.example/deals/2026/07/24/ferngate-leads-40m-round-in-quillmoor",
+          "title": "Ferngate leads $40M round in warehouse-robot maker Quillmoor",
+          "content": "Ferngate Ventures has led a $40 million Series B investment in Quillmoor Robotics, the warehouse automation company announced on July 23, 2026.",
+          "score": 0.88,
+          "published_date": "Fri, 24 Jul 2026 09:30:00 GMT",
+          "raw_content": null
+        }
+      ],
+      "response_time": 0.0,
+      "request_id": "synthetic-1"
+    },
+    "Quillmoor Robotics leadership": {
+      "query": "Quillmoor Robotics leadership",
+      "follow_up_questions": null,
+      "answer": null,
+      "images": [],
+      "results": [
+        {
+          "url": "https://roboticsbeat.example/2026/07/23/quillmoor-robotics-raises-40m-series-b",
+          "title": "Quillmoor Robotics raises $40 million Series B to scale warehouse picking arms",
+          "content": "Quillmoor Robotics, a Pittsburgh startup that builds robotic arms for picking individual items in warehouses, has raised $40 million in a Series B round led by Ferngate Ventures.",
+          "score": 0.39,
+          "published_date": "Thu, 23 Jul 2026 14:05:00 GMT",
+          "raw_content": null
+        }
+      ],
+      "response_time": 0.0,
+      "request_id": "synthetic-2"
+    },
+    "Veltrane Analytics acquisition": {
+      "query": "Veltrane Analytics acquisition",
+      "follow_up_questions": null,
+      "answer": null,
+      "images": [],
+      "results": [],
+      "response_time": 0.0,
+      "request_id": "synthetic-3"
+    },
+    "Veltrane Analytics news": {
+      "query": "Veltrane Analytics news",
+      "follow_up_questions": null,
+      "answer": null,
+      "images": [],
+      "results": [],
+      "response_time": 0.0,
+      "request_id": "synthetic-4"
+    }
+  },
+  "extract_responses": {
+    "https://roboticsbeat.example/2026/07/23/quillmoor-robotics-raises-40m-series-b": {
+      "url": "https://roboticsbeat.example/2026/07/23/quillmoor-robotics-raises-40m-series-b",
+      "title": "Quillmoor Robotics raises $40 million Series B to scale warehouse picking arms",
+      "raw_content": "Quillmoor Robotics, a Pittsburgh startup that builds robotic arms for picking individual items in warehouses, said on Thursday, July 23, 2026, that it has raised $40 million in a Series B round led by Ferngate Ventures. Existing investors Old Mill Capital and Harrow Street Partners also took part.\n\nThe company plans to use the money to double its manufacturing capacity and grow its field-service team ahead of deployments with two regional grocery chains scheduled for early 2027.\n\n\"Picking is still the most labour-intensive job in a modern warehouse,\" chief executive Mara Ilves said. \"This round lets us build arms as fast as customers are asking for them.\"\n\nQuillmoor has raised $58 million to date. It did not disclose its valuation.\n\nThe Series B follows a pilot at a distribution centre in Ohio, where the company says its arms handled more than 1,200 picks per hour across a catalogue of about 30,000 products.",
+      "images": []
+    },
+    "https://thefundingwire.example/deals/2026/07/24/ferngate-leads-40m-round-in-quillmoor": {
+      "url": "https://thefundingwire.example/deals/2026/07/24/ferngate-leads-40m-round-in-quillmoor",
+      "title": "Ferngate leads $40M round in warehouse-robot maker Quillmoor",
+      "raw_content": "Ferngate Ventures has led a $40 million Series B investment in Quillmoor Robotics, the warehouse automation company announced on July 23, 2026.\n\nQuillmoor's arms combine a suction gripper with a vision model trained on retail packaging to pick single items from mixed bins, a task most warehouses still staff by hand. The company says two regional grocery chains are preparing larger rollouts next year.\n\nFerngate partner Tomas Brandt will join Quillmoor's board. \"Every operator we spoke to has the same bottleneck,\" Brandt said.\n\nExisting investors Old Mill Capital and Harrow Street Partners also invested. The round brings Quillmoor's total funding to $58 million.",
+      "images": []
+    }
+  },
+  "meta": {
+    "config_name": "demo",
+    "capture_window": "month",
+    "eval_window": "week",
+    "extract_top_k": 6,
+    "captured_at": "2026-07-28",
+    "model": "moonshotai/Kimi-K2.6",
+    "git_sha": "synthetic",
+    "synthetic": true,
+    "unextracted_dropped": 0,
+    "arm": "run1",
+    "split_date": "2026-07-24",
+    "undated_excluded": 0
+  }
+}

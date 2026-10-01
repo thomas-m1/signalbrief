@@ -1,0 +1,6 @@
+name: due-diligence
+watchlist: [Databricks, Snowflake, Confluent, MongoDB]
+lens: "M&A, funding, leadership changes, and market entry"
+window: month
+max_results_per_query: 10
+extract_top_k: 15

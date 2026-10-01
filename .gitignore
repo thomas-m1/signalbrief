@@ -1,0 +1,30 @@
+# Secrets
+.env
+.env.local
+
+# Local tooling
+.claude/settings.local.json
+.claude/CLAUDE.md
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+
+# Working plans and specs (superpowers skills write here)
+docs/superpowers/
+
+# Runtime output of `signalbrief run` (anchored: examples/briefs/ is tracked)
+/.signalbrief_state/
+/briefs/
+
+# Captured corpora hold third-party article text and are never committed
+# (see evals/README.md). Only the synthetic demo corpus and the ecosystem
+# results ship.
+evals/fixtures/*
+!evals/fixtures/demo_*.json
+evals/labels/text/
+evals/results/*
+!evals/results/ecosystem/

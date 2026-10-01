@@ -1,0 +1,15 @@
+# DERIVED, not hand-labeled: an event is seen_in_run1 iff any of its
+# labeled articles is present in run1's fixture. True by construction of
+# the split.
+seen_in_run1:
+- EV1
+- EV2
+- EV3
+- EV4
+- EV5
+new_in_run2:
+- EV10
+- EV6
+- EV7
+- EV8
+- EV9

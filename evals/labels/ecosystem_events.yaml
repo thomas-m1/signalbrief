@@ -1,0 +1,267 @@
+# signalbrief evaluation labels -- ecosystem
+#
+# Methodology: AI-drafted from the frozen corpus, cross-checked by a second
+# model, then reviewed and edited by the author. Based only on the frozen
+# article text -- never signalbrief's own extraction, which is the
+# independence this labeling step exists to protect. See evals/README.md.
+#
+# The capture these labels refer to (`capture:` and each `text:` path) is not
+# in this repository because it holds third-party article text.
+# `url` and `title` identify each article.
+#
+version: 1
+config: ecosystem
+capture: evals/fixtures/ecosystem_capture.json
+split_date: '2026-07-29'
+articles:
+- url_key: https://opportunitiesforyouth.org/2026/07/31/openai-student-collective-2026-2027-apply-to-become-a-campus-lead-and-receive-funding-chatgpt-access-codex-credits-and-a-cash-stipend
+  url: https://opportunitiesforyouth.org/2026/07/31/openai-student-collective-2026-2027-apply-to-become-a-campus-lead-and-receive-funding-chatgpt-access-codex-credits-and-a-cash-stipend
+  evidence_id: E1
+  title: 'OpenAI Student Collective 2026–2027: Apply to Become a Campus Lead and Receive Funding, ChatGPT Access, Codex Credits
+    and a Cash Stipend'
+  domain: null
+  published_date: Fri, 31 Jul 2026 12:28:27 GMT
+  text: evals/labels/text/03726a9a86d7.md
+  events:
+  - event_id: EV1
+    entity: OpenAI
+    event_type: launch
+    announcement_date: '2026-07-29'
+    amount: null
+- url_key: https://nytimes.com/2026/07/27/technology/openai-data-center-nvidia.html
+  url: https://www.nytimes.com/2026/07/27/technology/openai-data-center-nvidia.html
+  evidence_id: E2
+  title: OpenAI Close to Landing $500 Billion Data Center With Backing From Nvidia
+  domain: null
+  published_date: Tue, 28 Jul 2026 03:08:44 GMT
+  text: evals/labels/text/56d6df45910f.md
+  events:
+  - event_id: EV2
+    entity: OpenAI
+    event_type: financial
+    announcement_date: '2026-07-27'
+    amount: $500 billion
+  - event_id: EV3
+    entity: Nvidia
+    event_type: financial
+    announcement_date: '2026-07-27'
+    amount: $250 billion
+- url_key: https://tradingview.com/news/tradingview:dcf9f96a1094b:0-nvda-nvidia-stock-pops-1-on-250-billion-openai-financing-in-the-works
+  url: https://www.tradingview.com/news/tradingview:dcf9f96a1094b:0-nvda-nvidia-stock-pops-1-on-250-billion-openai-financing-in-the-works
+  evidence_id: E3
+  title: 'NVDA: Nvidia Stock Pops 1% on $250 Billion OpenAI Financing in the Works — TradingView News'
+  domain: null
+  published_date: Mon, 27 Jul 2026 08:14:13 GMT
+  text: evals/labels/text/5d8595278058.md
+  events:
+  - event_id: EV3
+    entity: Nvidia
+    event_type: financial
+    announcement_date: '2026-07-27'
+    amount: $250 billion
+- url_key: https://axios.com/2026/07/27/nvidia-openai-financing-ai-jensen-huang-ssi
+  url: https://www.axios.com/2026/07/27/nvidia-openai-financing-ai-jensen-huang-ssi
+  evidence_id: E4
+  title: Nvidia reignites "circular" AI concerns as it weighs OpenAI ...
+  domain: null
+  published_date: Mon, 27 Jul 2026 16:01:52 GMT
+  text: evals/labels/text/5b19311cfb92.md
+  events:
+  - event_id: EV3
+    entity: Nvidia
+    event_type: financial
+    announcement_date: '2026-07-27'
+    amount: $250 billion
+  - event_id: EV4
+    entity: Nvidia
+    event_type: financial
+    announcement_date: '2026-07-27'
+    amount: $350 billion
+  - event_id: EV5
+    entity: Nvidia
+    event_type: partnership
+    announcement_date: '2026-07-27'
+    amount: null
+- url_key: https://openai.com/student-collective
+  url: https://openai.com/student-collective
+  evidence_id: E5
+  title: Student Collective | OpenAI
+  domain: null
+  published_date: Wed, 29 Jul 2026 17:00:00 GMT
+  text: evals/labels/text/beded1ad0c95.md
+  events:
+  - event_id: EV1
+    entity: OpenAI
+    event_type: launch
+    announcement_date: '2026-07-29'
+    amount: null
+- url_key: https://axios.com/2026/07/30/ai-hedge-fund-situational-awareness-citadel
+  url: https://www.axios.com/2026/07/30/ai-hedge-fund-situational-awareness-citadel
+  evidence_id: E6
+  title: AI-focused hedge fund sells all of its stocks
+  domain: null
+  published_date: Thu, 30 Jul 2026 16:18:39 GMT
+  text: evals/labels/text/94845b7994cb.md
+  events:
+  - event_id: EV6
+    entity: Situational Awareness
+    event_type: financial
+    announcement_date: '2026-07-29'
+    amount: null
+- url_key: https://cnbc.com/2026/07/30/leopold-aschenbrenners-hedge-fund-is-facing-steep-ai-losses.html
+  url: https://www.cnbc.com/2026/07/30/leopold-aschenbrenners-hedge-fund-is-facing-steep-ai-losses.html
+  evidence_id: E7
+  title: Star AI investor Leopold Aschenbrenner is unwinding trades after steep losses, sources say
+  domain: null
+  published_date: Thu, 30 Jul 2026 13:05:23 GMT
+  text: evals/labels/text/8890515a5834.md
+  events:
+  - event_id: EV6
+    entity: Situational Awareness
+    event_type: financial
+    announcement_date: '2026-07-30'
+    amount: null
+- url_key: https://openai.com/index/health-in-chatgpt
+  url: https://openai.com/index/health-in-chatgpt
+  evidence_id: E8
+  title: Launching Health in ChatGPT
+  domain: null
+  published_date: Thu, 30 Jul 2026 10:00:00 GMT
+  text: evals/labels/text/bf70d809f954.md
+  events:
+  - event_id: EV7
+    entity: OpenAI
+    event_type: launch
+    announcement_date: '2026-07-23'
+    amount: null
+- url_key: https://openai.com/index/introducing-openai-presence
+  url: https://openai.com/index/introducing-openai-presence
+  evidence_id: E9
+  title: Introducing OpenAI Presence
+  domain: null
+  published_date: Thu, 30 Jul 2026 10:00:00 GMT
+  text: evals/labels/text/839f7a51d7b5.md
+  events:
+  - event_id: EV8
+    entity: OpenAI
+    event_type: launch
+    announcement_date: '2026-07-22'
+    amount: null
+- url_key: https://wsj.com/tech/ai/a-backlash-against-anthropic-is-brewing-in-silicon-valley-3b3ddc80
+  url: https://www.wsj.com/tech/ai/a-backlash-against-anthropic-is-brewing-in-silicon-valley-3b3ddc80
+  evidence_id: E10
+  title: A Backlash Against Anthropic Is Brewing in Silicon Valley
+  domain: null
+  published_date: Wed, 29 Jul 2026 01:00:00 GMT
+  text: evals/labels/text/ffeceeff4f6f.md
+  events: []
+- url_key: https://finance.yahoo.com/technology/ai/articles/anthropic-ipo-could-240-billion-143820086.html
+  url: https://finance.yahoo.com/technology/ai/articles/anthropic-ipo-could-240-billion-143820086.html
+  evidence_id: E11
+  title: Anthropic’s IPO Could Be a $240 Billion Moment for Amazon (AMZN)
+  domain: null
+  published_date: Thu, 30 Jul 2026 17:00:00 GMT
+  text: evals/labels/text/5ad97bd664fd.md
+  events: []
+- url_key: https://reuters.com/legal/litigation/banks-talks-lend-15-billion-anthropic-data-center-backed-by-google-wsj-reports-2026-07-30
+  url: https://www.reuters.com/legal/litigation/banks-talks-lend-15-billion-anthropic-data-center-backed-by-google-wsj-reports-2026-07-30
+  evidence_id: E12
+  title: Banks in talks to lend $15 billion for Anthropic data center ...
+  domain: null
+  published_date: Thu, 30 Jul 2026 18:25:32 GMT
+  text: evals/labels/text/71880dd44bd7.md
+  events:
+  - event_id: EV9
+    entity: Nexus Data Centers
+    event_type: funding
+    announcement_date: '2026-07-30'
+    amount: $15 billion
+- url_key: https://businessinsider.com/situational-awareness-keeps-anthropic-stake-portfolio-sale-citadel-2026-7
+  url: https://www.businessinsider.com/situational-awareness-keeps-anthropic-stake-portfolio-sale-citadel-2026-7
+  evidence_id: E13
+  title: Situational Awareness Keeps Anthropic Stake in Portfolio Sale to Citadel - Business Insider
+  domain: null
+  published_date: Thu, 30 Jul 2026 16:43:23 GMT
+  text: evals/labels/text/8caa9ba0eb0b.md
+  events:
+  - event_id: EV6
+    entity: Situational Awareness
+    event_type: financial
+    announcement_date: '2026-07-29'
+    amount: null
+- url_key: https://wsj.com/tech/banks-in-talks-to-lend-15-billion-for-anthropic-data-center-backed-by-google-606d7afd
+  url: https://www.wsj.com/tech/banks-in-talks-to-lend-15-billion-for-anthropic-data-center-backed-by-google-606d7afd
+  evidence_id: E14
+  title: Exclusive | Banks in Talks to Lend $15 Billion for Anthropic Data Center Backed by Google
+  domain: null
+  published_date: Thu, 30 Jul 2026 17:42:00 GMT
+  text: evals/labels/text/9e6cc2dcae69.md
+  events:
+  - event_id: EV9
+    entity: Nexus Data Centers
+    event_type: funding
+    announcement_date: '2026-07-30'
+    amount: $15 billion
+- url_key: https://cnbc.com/2026/07/30/nexus-data-centers-in-advanced-talks-to-secure-15b-for-google-backed-anthropic-data-center.html
+  url: https://www.cnbc.com/2026/07/30/nexus-data-centers-in-advanced-talks-to-secure-15b-for-google-backed-anthropic-data-center.html
+  evidence_id: E15
+  title: Nexus Data Centers in advanced talks to secure $15B for ...
+  domain: null
+  published_date: Thu, 30 Jul 2026 21:50:17 GMT
+  text: evals/labels/text/9a67381f25b3.md
+  events:
+  - event_id: EV9
+    entity: Nexus Data Centers
+    event_type: funding
+    announcement_date: '2026-07-30'
+    amount: $15 billion
+- url_key: https://techcrunch.com/2026/07/30/ai-hedge-fund-situational-awareness-may-have-sold-its-public-portfolio-but-it-still-has-its-anthropic-shares
+  url: https://techcrunch.com/2026/07/30/ai-hedge-fund-situational-awareness-may-have-sold-its-public-portfolio-but-it-still-has-its-anthropic-shares
+  evidence_id: E16
+  title: AI hedge fund Situational Awareness may have sold its ...
+  domain: null
+  published_date: Thu, 30 Jul 2026 23:25:58 GMT
+  text: evals/labels/text/71a06a2d913e.md
+  events:
+  - event_id: EV6
+    entity: Situational Awareness
+    event_type: financial
+    announcement_date: '2026-07-29'
+    amount: null
+- url_key: https://aljazeera.com/news/2026/7/31/after-openai-disclosure-anthropic-claude-hacked-outside-systems
+  url: https://www.aljazeera.com/news/2026/7/31/after-openai-disclosure-anthropic-claude-hacked-outside-systems
+  evidence_id: E17
+  title: After OpenAI disclosure, Anthropic says Claude also ...
+  domain: null
+  published_date: Fri, 31 Jul 2026 04:02:03 GMT
+  text: evals/labels/text/fee0e4247478.md
+  events:
+  - event_id: EV10
+    entity: Anthropic
+    event_type: other
+    announcement_date: '2026-07-30'
+    amount: null
+- url_key: https://seekingalpha.com/article/4926124-nebius-stock-software-company-market-insists-on-renting-out
+  url: https://seekingalpha.com/article/4926124-nebius-stock-software-company-market-insists-on-renting-out
+  evidence_id: E18
+  title: 'Nebius Stock: A Software Company The Market Insists On ...'
+  domain: null
+  published_date: Tue, 28 Jul 2026 08:34:48 GMT
+  text: evals/labels/text/778515bfbd3f.md
+  events: []
+- url_key: https://nebius.science/stories/grant-priorities
+  url: https://nebius.science/stories/grant-priorities
+  evidence_id: E19
+  title: 'Compute Grants: The Research We Power'
+  domain: null
+  published_date: Wed, 29 Jul 2026 00:00:00 GMT
+  text: evals/labels/text/12a568441711.md
+  events: []
+- url_key: https://finance.yahoo.com/technology/ai/articles/meta-meta-could-spend-62-143403056.html
+  url: https://finance.yahoo.com/technology/ai/articles/meta-meta-could-spend-62-143403056.html
+  evidence_id: E20
+  title: Meta (META) Could Spend $62 Billion With CoreWeave ...
+  domain: null
+  published_date: Thu, 30 Jul 2026 17:00:00 GMT
+  text: evals/labels/text/8eb27f15899d.md
+  events: []
